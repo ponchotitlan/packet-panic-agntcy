@@ -1,0 +1,94 @@
+{
+  "theme": {
+    "bg": "#00142b",
+    "bg2": "#0a2c57",
+    "bg3": "#001a38",
+    "card": "#021a38",
+    "border": "#10335f",
+    "text": "#ffffff",
+    "muted": "#b9c4d3",
+    "a1": "#fbaf45",
+    "a2": "#187adc",
+    "a3": "#5bb4ff",
+    "mode": "dark",
+    "on_accent": "#05060a"
+  },
+  "session": {
+    "title": "From the Tower of Babel to the Internet of Agents",
+    "headline": "From the Tower of Babel to the [[Internet of Agents]]",
+    "event": "NDC AI 2026",
+    "pillars": [
+      "Discovery",
+      "Identity",
+      "Messaging",
+      "Observability"
+    ],
+    "lang": "en"
+  },
+  "brand": {
+    "logos": [
+      {
+        "name": "Cisco",
+        "light": "images/cisco-light.svg",
+        "dark": "images/cisco-dark.svg"
+      },
+      {
+        "name": "NDC AI",
+        "light": "images/ndc-ai-logo.svg"
+      }
+    ]
+  },
+  "deck": {
+    "slides": [
+      {
+        "type": "cover",
+        "title": "From the Tower of Babel to the Internet of Agents",
+        "sub": "The open-source AGNTCY project · NDC AI 2026"
+      },
+      {
+        "type": "html",
+        "title": "Meet the speaker",
+        "html": "\n<style>\n.tm{width:100%;max-width:1180px;margin:0 auto;border:1px solid var(--border);border-radius:20px;overflow:hidden;background:rgba(0,9,22,.78);box-shadow:0 20px 60px rgba(0,0,0,.35);font-family:var(--font-body),system-ui,sans-serif}\n.tm-bar{display:flex;align-items:center;gap:12px;padding:10px 20px;border-bottom:1px solid var(--border);font-family:var(--font-head),sans-serif;font-weight:600;font-size:.72em;color:var(--text)}\n.tm-av{width:2.1em;height:2.1em;border-radius:50%;display:grid;place-items:center;border:1px solid var(--border);background:var(--card)}\n.tm-av svg{width:58%;height:58%}\n.tm-main{display:flex;flex-direction:column;gap:clamp(8px,1.8vh,16px);padding:clamp(12px,2.4vh,22px) 24px}\n.tm .u{align-self:flex-end;max-width:70%;padding:.55em 1.1em;border-radius:18px;font-size:.8em;line-height:1.35;border:1px solid rgba(var(--a2-rgb),.55);background:linear-gradient(135deg,rgba(var(--a1-rgb),.16),rgba(var(--a2-rgb),.30))}\n.tm .c{position:relative;align-self:flex-start;display:flex;align-items:center;gap:1.4em;max-width:88%;padding:clamp(10px,1.8vh,16px) 1.4em clamp(10px,1.8vh,16px) clamp(10px,1.8vh,16px);border:1px solid var(--border);border-radius:16px;background:rgba(var(--text-rgb),.035)}\n.tm .c .txt{font-size:.8em;line-height:1.45}\n.tm .c .txt p{margin:0 0 .45em}.tm .c .txt p:last-child{margin:0}\n.tm .c .txt b{font-weight:700;color:#fff}\n.tm .c .mut{color:var(--muted)}\n.tm .c .k{color:var(--a1);font-weight:500;margin-right:.3em}\n.tm .c .media{flex:none}\n.tm .c .lego{display:block;width:min(150px,18vh);aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:14px}\n.tm .c .glare{width:min(130px,16vh)}\n.tm .c .glare .tile{padding:7px;border-radius:20px}\n.tm .u,.tm .c{opacity:0;transform:translateY(8px);transition:opacity .45s ease,transform .45s ease}\n.tm .u.on,.tm .c.on{opacity:1;transform:none}\n.tm .c .txt,.tm .c .media{opacity:0;transition:opacity .45s ease}\n.tm .c.done .txt,.tm .c.done .media{opacity:1}\n.tm .dots{position:absolute;left:1.6em;top:50%;transform:translateY(-50%);display:none;gap:7px}\n.tm .c.think .dots{display:flex}\n.tm .dots i{width:.55em;height:.55em;border-radius:50%;background:var(--a1);animation:tmdot 1s ease-in-out infinite}\n.tm .dots i:nth-child(2){animation-delay:.15s;background:var(--a2)}.tm .dots i:nth-child(3){animation-delay:.3s;background:#5bb4ff}\n@keyframes tmdot{0%,100%{opacity:.25;transform:translateY(0)}50%{opacity:1;transform:translateY(-4px)}}\n@media (max-width:760px){.tm .c{flex-direction:column;align-items:flex-start;max-width:100%}.tm .u{max-width:90%}}\n.tm .r{visibility:hidden}\n.tm .t.cur::after{content:\"\";display:inline-block;width:2px;height:1em;margin-left:2px;background:var(--a1);vertical-align:-.12em;animation:tmblink 1s steps(1) infinite}\n@keyframes tmblink{50%{opacity:0}}\n</style>\n<div class=\"tm\" role=\"img\" aria-label=\"A chat with an agent: asked to introduce the speaker, it presents Alfonso Poncho Sandoval, then shares his LinkedIn QR code.\">\n  <div class=\"tm-bar\"><span class=\"tm-av\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2l2.2 6.3L21 10l-6.8 1.7L12 18l-2.2-6.3L3 10l6.8-1.7z\" fill=\"#fbaf45\"/><path d=\"M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z\" fill=\"#5bb4ff\"/></svg></span>Agent</div>\n  <div class=\"tm-main\">\n    <div class=\"u\" data-m=\"u1\">Introduce our speaker to the room</div>\n    <div class=\"c\" data-m=\"c1\">\n      <div class=\"media\"><img class=\"lego\" src=\"../../images/speaker-lego.jpg\" alt=\"Lego minifigure of the speaker wearing a Cisco Developer t-shirt\"></div>\n      <div class=\"txt\">\n        <p>Meet <b>Alfonso &ldquo;Poncho&rdquo; Sandoval</b>.</p>\n        <p>Developer Advocate &#x1F951; at <b>Cisco Systems</b>, based in <b>Lisbon, Portugal</b> &#x1F1F5;&#x1F1F9;.</p>\n        <p>Active member of the <b>DevRel Foundation</b> under the Linux Foundation umbrella.</p>\n        <p><span class=\"k\">GitHub:</span>ponchotitlan</p>\n      </div>\n      <div class=\"dots\"><i></i><i></i><i></i></div>\n    </div>\n    <div class=\"u\" data-m=\"u2\">what about his LinkedIn?</div>\n    <div class=\"c\" data-m=\"c2\">\n      <div class=\"media\"><div class=\"glare\"><span class=\"tile\"><img src=\"../../images/qr-linkedin.png\" alt=\"QR code to the speaker's LinkedIn profile\"></span></div></div>\n      <div class=\"txt\">\n        <p>Here you go. Scan the code to connect with <b>Poncho</b> on <b>LinkedIn</b>.</p>\n        <p class=\"mut\">Questions, ideas and agent war stories are all welcome.</p>\n        <p><span class=\"k\">LinkedIn:</span>asandovalros</p>\n      </div>\n      <div class=\"dots\"><i></i><i></i><i></i></div>\n    </div>\n  </div>\n</div>\n<script>\n(function(){\n  var sec=document.currentScript.closest('section'),\n      m={};[].forEach.call(sec.querySelectorAll('[data-m]'),function(e){m[e.getAttribute('data-m')]=e}),\n      still=matchMedia('(prefers-reduced-motion:reduce)').matches||/[?&]shot=\\d+/.test(location.search),\n      run=0;\n  function prep(el){\n    var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),nodes=[],n,pairs=[];\n    while(n=w.nextNode())if(n.nodeValue.trim())nodes.push(n);\n    nodes.forEach(function(n){\n      var t=document.createElement('span'),r=document.createElement('span');\n      t.className='t';r.className='r';r.textContent=n.nodeValue;\n      n.parentNode.replaceChild(r,n);r.parentNode.insertBefore(t,r);\n      pairs.push({t:t,r:r,full:n.nodeValue,chars:Array.from(n.nodeValue)});\n    });\n    return pairs;\n  }\n  var T={u1:prep(m.u1),u2:prep(m.u2),c1:prep(m.c1.querySelector('.txt')),c2:prep(m.c2.querySelector('.txt'))};\n  function wait(ms,id){return new Promise(function(r){setTimeout(function(){r(id===run)},ms)})}\n  function clear(pairs){pairs.forEach(function(p){p.t.textContent='';p.t.classList.remove('cur');p.r.textContent=p.full})}\n  function fill(pairs){pairs.forEach(function(p){p.t.textContent=p.full;p.t.classList.remove('cur');p.r.textContent=''})}\n  async function type(pairs,speed,id){\n    for(var k=0;k<pairs.length;k++){\n      var p=pairs[k];p.t.classList.add('cur');\n      for(var i=1;i<=p.chars.length;i++){\n        p.t.textContent=p.chars.slice(0,i).join('');p.r.textContent=p.chars.slice(i).join('');\n        if(!await wait(speed,id))return false;\n      }\n      p.t.classList.remove('cur');\n    }\n    return true;\n  }\n  function reset(){run++;for(var k in m)m[k].classList.remove('on','think','done');for(var k in T)clear(T[k])}\n  function final(){for(var k in m){m[k].classList.add('on');m[k].classList.remove('think');if(k[0]==='c')m[k].classList.add('done')}for(var k in T)fill(T[k])}\n  async function play(){\n    reset();var id=run;\n    if(!await wait(400,id))return;\n    m.u1.classList.add('on');if(!await wait(300,id))return;\n    if(!await type(T.u1,38,id))return;\n    if(!await wait(300,id))return;\n    m.c1.classList.add('on','think');if(!await wait(1800,id))return;\n    m.c1.classList.remove('think');m.c1.classList.add('done');\n    if(!await type(T.c1,11,id))return;\n    if(!await wait(1200,id))return;\n    m.u2.classList.add('on');if(!await wait(300,id))return;\n    if(!await type(T.u2,38,id))return;\n    if(!await wait(300,id))return;\n    m.c2.classList.add('on','think');if(!await wait(1800,id))return;\n    m.c2.classList.remove('think');m.c2.classList.add('done');\n    await type(T.c2,11,id);\n  }\n  if(still){final();return}\n  new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)play();else reset()})},{threshold:.6}).observe(sec);\n})();\n</script>\n"
+      },
+      {
+        "type": "html",
+        "title": "Raise your hand if…",
+        "html": "\n<style>\n.rh{width:100%;max-width:1100px;margin:0 auto}\n.rh-head{display:flex;align-items:center;gap:.5em;margin:0 0 .7em}\n.rh-head .hand{font-size:1.6em;line-height:1;animation:rhwave 2.4s ease-in-out infinite;transform-origin:70% 80%;display:inline-block}\n@keyframes rhwave{0%,60%,100%{transform:rotate(0)}10%{transform:rotate(14deg)}20%{transform:rotate(-8deg)}30%{transform:rotate(14deg)}40%{transform:rotate(-4deg)}50%{transform:rotate(10deg)}}\n.rh-head h2{margin:0}\n.rh-list{display:flex;flex-direction:column;gap:clamp(10px,2vh,18px)}\n.rq{display:flex;align-items:center;gap:1.2em;padding:clamp(12px,2.2vh,20px) 1.4em;border:1px solid var(--border);border-radius:18px;background:var(--card);opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease,border-color .5s ease}\n.rq.on{opacity:1;transform:none;border-color:rgba(var(--a1-rgb),.7)}\n.rq.on.past{opacity:.5;border-color:var(--border)}\n.rq .n{flex:none;width:2.1em;height:2.1em;border-radius:50%;display:grid;place-items:center;font-family:var(--font-head),sans-serif;font-weight:700;background:var(--grad);color:var(--on-accent)}\n.rq .tag{display:block;font-family:var(--font-head),sans-serif;font-size:.5em;letter-spacing:.14em;text-transform:uppercase;color:var(--a1);margin:0 0 .3em}\n.rq p{margin:0;font-size:1.05em;line-height:1.3;font-weight:500}\n.rq b{font-weight:700;color:#fff}\n.rq-punch{margin:.9em 0 0;font-family:var(--font-head),sans-serif;font-weight:700;font-size:1.5em;letter-spacing:-.01em;opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}\n.rq-punch.on{opacity:1;transform:none}\n</style>\n<div class=\"rh\">\n  <div class=\"rh-head\"><span class=\"hand\" aria-hidden=\"true\">&#x270B;</span><h2>Raise your hand if&hellip;</h2></div>\n  <div class=\"rh-list\">\n    <div class=\"rq\"><span class=\"n\">1</span><div><span class=\"tag\">Raise your hand</span><p>&hellip;you have <b>built or used a multi-agent system</b>.</p></div></div>\n    <div class=\"rq\"><span class=\"n\">2</span><div><span class=\"tag\">Keep it raised if</span><p>&hellip;your agents run on <b>different frameworks</b>, <b>different LLMs</b>, from <b>different vendors</b>.</p></div></div>\n    <div class=\"rq\"><span class=\"n\">3</span><div><span class=\"tag\">Keep it raised if</span><p>&hellip;you have spent <b>more time making them understand each other</b> than making them useful.</p></div></div>\n  </div>\n  <p class=\"rq-punch\">Look around the room. <span class=\"grad\">That is the Tower of Babel.</span></p>\n</div>\n<script>\n(function(){\n  var sec=document.currentScript.closest('section'),\n      qs=[].slice.call(sec.querySelectorAll('.rq')),\n      punch=sec.querySelector('.rq-punch'),\n      total=qs.length+1,n=0,active=false,\n      still=matchMedia('(prefers-reduced-motion:reduce)').matches||/[?&]shot=\\d+/.test(location.search);\n  function render(){\n    qs.forEach(function(q,i){q.classList.toggle('on',i<n);q.classList.toggle('past',i<n-1||n>qs.length)});\n    punch.classList.toggle('on',n>qs.length);\n  }\n  if(still){n=total;render();return}\n  render();\n  function next(){if(n<total){n++;render();return true}return false}\n  function prev(){if(n>0){n--;render();return true}return false}\n  new IntersectionObserver(function(es){es.forEach(function(e){active=e.isIntersecting;if(!active){n=0;render()}})},{threshold:.6}).observe(sec);\n  window.addEventListener('keydown',function(e){\n    if(!active)return;\n    var fwd=[' ','ArrowDown','ArrowRight','PageDown','Enter'].indexOf(e.key)>-1,\n        back=['ArrowUp','ArrowLeft','PageUp'].indexOf(e.key)>-1;\n    if((fwd&&next())||(back&&prev())){e.preventDefault();e.stopImmediatePropagation()}\n  },true);\n  sec.addEventListener('click',function(){next()});\n})();\n</script>\n"
+      },
+      {
+        "type": "statement",
+        "title": "A tower that could not be finished",
+        "lead": "In the story of Babel, builders who stopped understanding each other stopped building together.",
+        "punch": "Hold that thought."
+      },
+      {
+        "type": "statement",
+        "title": "Agents have their own Babel",
+        "lead": "AI agents are built by different vendors, with different frameworks, and they do not naturally work together."
+      },
+      {
+        "type": "statement",
+        "title": "AGNTCY is an open-source stack for that gap",
+        "lead": "It lets AI agents collaborate across vendors and frameworks. It is part of the Linux Foundation.",
+        "punch": "The goal: build the Internet of Agents (IoA)."
+      },
+      {
+        "type": "pillars",
+        "title": "Four things agents need to work together",
+        "lead": "Discovery, identity, messaging and observability."
+      },
+      {
+        "type": "links",
+        "title": "Thank you",
+        "items": [
+          {
+            "title": "AGNTCY",
+            "url": "https://agntcy.org/",
+            "emoji": "🌐",
+            "img": "images/qr-agntcy.png"
+          }
+        ]
+      }
+    ]
+  }
+}

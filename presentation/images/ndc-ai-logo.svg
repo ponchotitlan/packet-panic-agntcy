@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 24 878 176" role="img" aria-label="NDC {AI}">
+  <g fill="#fff">
+    <!-- N -->
+    <path d="M32 39H62L118 127V39H145V174H115L59 86V174H32Z"/>
+    <!-- D -->
+    <path fill-rule="evenodd" d="M172 39H228C262 39 286 60 286 106.5C286 153 262 174 228 174H172ZM199 63V150H226C246 150 259 135 259 106.5C259 78 246 63 226 63Z"/>
+    <!-- A -->
+    <path fill-rule="evenodd" d="M599 174L652 39H667L720 174H704L691 140H628L615 174ZM634 126H685L659.5 60Z"/>
+    <!-- I -->
+    <rect x="742" y="39" width="17" height="135"/>
+  </g>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+    <!-- C -->
+    <path d="M414.6 72A56 56 0 1 0 414.6 141" stroke-width="27" stroke-linecap="butt"/>
+    <!-- { -->
+    <path d="M533 38H525C512 38 506 46 506 60V88C506 100 498 108 483 111.5C498 115 506 123 506 135V163C506 177 512 185 525 185H533" stroke-width="14"/>
+    <!-- } -->
+    <path transform="translate(1370 0) scale(-1 1)" d="M533 38H525C512 38 506 46 506 60V88C506 100 498 108 483 111.5C498 115 506 123 506 135V163C506 177 512 185 525 185H533" stroke-width="14"/>
+  </g>
+</svg>
