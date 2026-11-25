@@ -179,7 +179,15 @@ html.shot.motion section.block>*{opacity:1!important;transform:none!important}
 </header>
 <main id="deck">
 <section class="block cover"  data-title="From the Tower of Babel to the Internet of Agents" data-mode="Cover">
-<div class="cover-grid"><div class="cover-text"><p class="cover-event">NDC AI 2026</p><h1>From the Tower of Babel to the Internet of Agents</h1><p class="sub">The open-source AGNTCY project</p></div></div></section>
+<style>
+.cover .cover-grid{grid-template-columns:minmax(0,1fr) auto;column-gap:clamp(32px,5vw,80px);align-items:center;row-gap:28px}
+.cover .takehome{gap:18px;font-weight:500}
+.cover .takehome .glare{width:clamp(230px,21vw,340px)}
+.cover .takehome .glare .tile{padding:clamp(18px,2vw,32px);border-radius:28px}
+.cover .takehome .glare img{border-radius:0}
+.cover .takehome .cap{font-family:var(--font-head),sans-serif;font-size:1.05em;font-weight:600;letter-spacing:.01em;color:var(--text)}
+@media (max-width:900px){.cover .cover-grid{grid-template-columns:1fr}.cover .takehome{justify-self:start}}
+</style><div class="cover-grid"><div class="cover-text"><p class="cover-event">NDC AI 2026</p><h1>From the Tower of Babel to the Internet of Agents</h1><p class="sub">The open-source AGNTCY project</p></div><aside class="takehome"><div class="glare"><span class="tile"><img src="../../images/qr-home.png" alt="QR code to take the presentation home"></span></div><span class="cap">Take this content home! Scan now</span></aside></div></section>
 
 <section class="block "  data-title="Meet the speaker" data-mode="Talk">
 <style>
