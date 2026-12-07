@@ -1768,6 +1768,57 @@ html.shot.motion section.block>*{opacity:1!important;transform:none!important}
 </script>
 </section>
 
+<section class="block sdkB"  data-title="The AGNTCY app SDK" data-mode="Talk">
+<style>
+.sdkB-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center;width:100%}
+.sdkB h2{margin:0 0 .12em;color:#fbaf45;font-size:clamp(28px,3.3vw,52px);line-height:1.1}
+.sdkB-sub{margin:0 0 .8em;font-size:1.2em;font-weight:300;color:#fff;line-height:1.2}
+.sdkB-list{display:grid;gap:9px}
+.sdkB-i{display:flex;align-items:center;gap:1em;padding:.6em 1em;border:1px solid rgba(251,175,69,.65);border-radius:16px;background:rgba(251,175,69,.08)}
+.sdkB-n{flex:none;width:2em;height:2em;border-radius:50%;display:grid;place-items:center;background:#fbaf45;color:var(--on-accent);font-family:var(--font-head),sans-serif;font-weight:700;font-size:.85em}
+.sdkB-i b{display:block;font-weight:500;font-size:1em;color:#fff;line-height:1.25}
+.sdkB-i span:not(.sdkB-n){display:block;font-size:.76em;color:var(--muted);line-height:1.3;margin-top:.15em}
+.sdkB code{font-family:ui-monospace,Menlo,monospace;font-size:.95em;color:#fbaf45}
+.sdkB-fig{margin:0;justify-self:center;width:min(100%,calc(64vh*1.15))}
+.sdkB-frame{border:1px solid rgba(251,175,69,.7);border-radius:18px;background:linear-gradient(rgba(251,175,69,.08),rgba(251,175,69,.08)),rgba(0,9,22,.6);box-shadow:0 0 0 1px rgba(251,175,69,.15),0 10px 40px rgba(251,175,69,.12);padding:clamp(10px,2vh,20px)}
+.sdkB-frame svg{display:block;width:100%;height:auto}
+.sdkB-frame svg text{font-family:Roboto,sans-serif}
+.sdkB [data-s]{opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
+.sdkB [data-s].on{opacity:1;transform:none}
+.sdkB-frame [data-s]{transform:none!important}
+@media (max-width:860px){.sdkB-wrap{grid-template-columns:1fr}}
+.sdkB-wrap{align-items:stretch!important}.sdkB-fig{display:flex;align-self:stretch}.sdkB-frame{flex:1;display:flex;align-items:center}.sdkB-frame svg{width:100%;height:auto;max-height:100%}
+</style>
+<div class="sdkB-wrap"><div><h2>The AGNTCY app SDK</h2><p class="sdkB-sub">No shared framework, no shared vendor</p>
+<div class="sdkB-list"><div class="sdkB-i" data-s="1"><span class="sdkB-n">1</span><div><b>Install</b><span><code>pip install agntcy-app-sdk</code> · Python 3.12+</span></div></div><div class="sdkB-i" data-s="2"><span class="sdkB-n">2</span><div><b>Wrap each agent as an A2A server</b><span>An agent card and an executor around your existing logic</span></div></div><div class="sdkB-i" data-s="3"><span class="sdkB-n">3</span><div><b>Choose a shared transport</b><span>For agents in different places, a SLIM node</span></div></div><div class="sdkB-i" data-s="4"><span class="sdkB-n">4</span><div><b>Call them from a client</b><span>An orchestrator creates it through the factory</span></div></div></div></div>
+<figure class="sdkB-fig"><div class="sdkB-frame"><svg viewBox="0 0 420 340" role="img" aria-label="Install the SDK. Wrap your agent: the A2A server surrounds your agent logic, and its executor translates A2A messages into calls your agent understands. Connect through a shared SLIM node, and an orchestrator calls the agents through a client."><g data-s="1"><rect x="14" y="14" width="200" height="30" rx="8" fill="rgba(0,9,22,.8)" stroke="#fbaf45" stroke-width="1.5"/><text x="114" y="33" style="fill:#fbaf45;font-size:11px;font-weight:400;text-anchor:middle;font-family:ui-monospace,Menlo,Consolas,monospace">pip install agntcy-app-sdk</text><rect x="30" y="140" width="110" height="140" rx="14" fill="#021a38" stroke="#fff" stroke-width="2.4"/><text x="85" y="196" style="fill:#fff;font-size:12.5px;font-weight:500;text-anchor:middle;">Your agent</text><text x="85" y="218" style="fill:#b9c4d3;font-size:9.5px;font-weight:400;text-anchor:middle;">LangGraph</text><text x="85" y="232" style="fill:#b9c4d3;font-size:9.5px;font-weight:400;text-anchor:middle;">CrewAI</text><text x="85" y="246" style="fill:#b9c4d3;font-size:9.5px;font-weight:400;text-anchor:middle;">vendor API</text></g><g data-s="2"><rect x="14" y="64" width="262" height="244" rx="18" fill="rgba(251,175,69,.06)" stroke="#fbaf45" stroke-width="2" stroke-dasharray="6 5"/><text x="30" y="84" style="fill:#fbaf45;font-size:10px;letter-spacing:.14em">A2A SERVER</text><rect x="150" y="70" width="112" height="24" rx="12" fill="#04213f" stroke="#fbaf45" stroke-width="1.6"/><text x="206" y="86" style="fill:#fff;font-size:11px;font-weight:500;text-anchor:middle;">Agent card</text><rect x="168" y="140" width="92" height="140" rx="12" fill="#04213f" stroke="#fbaf45" stroke-width="2.2"/><text x="214" y="158" style="fill:#fbaf45;font-size:10px;letter-spacing:.12em;text-anchor:middle">EXECUTOR</text><rect x="180" y="170" width="68" height="22" rx="11" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.4"/><text x="214" y="185" style="fill:#fff;font-size:9.5px;font-weight:500;text-anchor:middle;">A2A message</text><path d="M214 196V224" stroke="#fbaf45" stroke-width="2"/><path d="M209 218l5 7 5-7" stroke="#fbaf45" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="180" y="230" width="68" height="22" rx="11" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.4"/><text x="214" y="245" style="fill:#fff;font-size:9.5px;font-weight:500;text-anchor:middle;">agent call</text><path d="M168 210H146" stroke="#fbaf45" stroke-width="2"/><path d="M152 205l-7 5 7 5" stroke="#fbaf45" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g data-s="3"><path d="M276 210H320" stroke="rgba(255,255,255,.35)" stroke-width="2"/><circle cx="352" cy="210" r="32" fill="#021a38" stroke="#fbaf45" stroke-width="2.5"/><text x="352" y="215" style="fill:#fbaf45;font-size:15px;font-weight:700;text-anchor:middle;">SLIM</text></g><g data-s="3" data-e="4"><text x="352" y="262" style="fill:#b9c4d3;font-size:10px;font-weight:400;text-anchor:middle;">shared node</text></g><g data-s="4"><rect x="296" y="14" width="112" height="48" rx="12" fill="#021a38" stroke="#fff" stroke-width="2.2"/><text x="352" y="34" style="fill:#fff;font-size:11.5px;font-weight:500;text-anchor:middle;">Orchestrator</text><text x="352" y="50" style="fill:#b9c4d3;font-size:8.5px;font-weight:400;text-anchor:middle;">client from the factory</text><path d="M352 62V178" stroke="rgba(255,255,255,.35)" stroke-width="2"/><path d="M340 238L314 270" stroke="rgba(255,255,255,.35)" stroke-width="2"/><path d="M364 238L380 270" stroke="rgba(255,255,255,.35)" stroke-width="2"/><rect x="282" y="270" width="60" height="36" rx="11" fill="#021a38" stroke="#22d3ee" stroke-width="2.2"/><text x="312" y="292" style="fill:#fff;font-size:10.5px;font-weight:500;text-anchor:middle;">Agent B</text><rect x="350" y="270" width="60" height="36" rx="11" fill="#021a38" stroke="#f472b6" stroke-width="2.2"/><text x="380" y="292" style="fill:#fff;font-size:10.5px;font-weight:500;text-anchor:middle;">Agent C</text><circle r="4" fill="#fbaf45" opacity="0"><animateMotion dur="1.6s" begin="0s" repeatCount="indefinite" calcMode="linear" path="M352 62V178"/><animate attributeName="opacity" dur="1.6s" begin="0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.85;1"/></circle><circle r="4" fill="#fbaf45" opacity="0"><animateMotion dur="2.2s" begin=".5s" repeatCount="indefinite" calcMode="linear" path="M320 210H142"/><animate attributeName="opacity" dur="2.2s" begin=".5s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.85;1"/></circle><circle r="4" fill="#fff" opacity="0"><animateMotion dur="2.2s" begin="1.4s" repeatCount="indefinite" calcMode="linear" path="M142 210H320"/><animate attributeName="opacity" dur="2.2s" begin="1.4s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.85;1"/></circle><circle r="4" fill="#fbaf45" opacity="0"><animateMotion dur="1.8s" begin=".9s" repeatCount="indefinite" calcMode="linear" path="M340 238L314 270"/><animate attributeName="opacity" dur="1.8s" begin=".9s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.85;1"/></circle><circle r="4" fill="#fbaf45" opacity="0"><animateMotion dur="1.8s" begin="1.1s" repeatCount="indefinite" calcMode="linear" path="M364 238L380 270"/><animate attributeName="opacity" dur="1.8s" begin="1.1s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.85;1"/></circle></g></svg></div></figure>
+</div>
+<script>
+(function(){
+  var sec=document.currentScript.closest('section'),
+      els=[].slice.call(sec.querySelectorAll('[data-s]')),
+      total=4,n=0,active=false,
+      still=matchMedia('(prefers-reduced-motion:reduce)').matches||/[?&]shot=\d+/.test(location.search);
+  function render(){els.forEach(function(e){
+    var s=+e.getAttribute('data-s'),en=e.getAttribute('data-e');
+    e.classList.toggle('on',n>=s&&(!en||n<+en));
+  })}
+  if(still){n=total;render();return}
+  render();
+  function next(){if(n<total){n++;render();return true}return false}
+  function prev(){if(n>0){n--;render();return true}return false}
+  new IntersectionObserver(function(es){es.forEach(function(e){active=e.isIntersecting;if(!active){n=0;render()}})},{threshold:.6}).observe(sec);
+  window.addEventListener('keydown',function(e){
+    if(!active)return;
+    var fwd=[' ','ArrowDown','ArrowRight','PageDown','Enter'].indexOf(e.key)>-1,
+        back=['ArrowUp','ArrowLeft','PageUp'].indexOf(e.key)>-1;
+    if((fwd&&next())||(back&&prev())){e.preventDefault();e.stopImmediatePropagation()}
+  },true);
+  sec.addEventListener('click',function(){next()});
+})();
+</script>
+</section>
+
 <section class="block dmo"  data-title="Demo time: Lungo, a coffee exchange" data-mode="Talk">
 <style>
 .dmo-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center;width:100%}
@@ -1831,124 +1882,6 @@ html.shot.motion section.block>*{opacity:1!important;transform:none!important}
 })();
 </script>
 </section>
-
-<section class="block sdkB"  data-title="My agents shall talk to your agents" data-mode="Talk">
-<style>
-.sdkB-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center;width:100%}
-.sdkB h2{margin:0 0 .12em;color:#fbaf45;font-size:clamp(28px,3.3vw,52px);line-height:1.1}
-.sdkB-sub{margin:0 0 .8em;font-size:1.2em;font-weight:300;color:#fff;line-height:1.2}
-.sdkB-list{display:grid;gap:9px}
-.sdkB-i{display:flex;align-items:center;gap:1em;padding:.6em 1em;border:1px solid rgba(251,175,69,.65);border-radius:16px;background:rgba(251,175,69,.08)}
-.sdkB-n{flex:none;width:2em;height:2em;border-radius:50%;display:grid;place-items:center;background:#fbaf45;color:var(--on-accent);font-family:var(--font-head),sans-serif;font-weight:700;font-size:.85em}
-.sdkB-i b{display:block;font-weight:500;font-size:1em;color:#fff;line-height:1.25}
-.sdkB-i span:not(.sdkB-n){display:block;font-size:.76em;color:var(--muted);line-height:1.3;margin-top:.15em}
-.sdkB code{font-family:ui-monospace,Menlo,monospace;font-size:.95em;color:#fbaf45}
-.sdkB-fig{margin:0;justify-self:center;width:min(100%,calc(64vh*1.15))}
-.sdkB-frame{border:1px solid rgba(251,175,69,.7);border-radius:18px;background:linear-gradient(rgba(251,175,69,.08),rgba(251,175,69,.08)),rgba(0,9,22,.6);box-shadow:0 0 0 1px rgba(251,175,69,.15),0 10px 40px rgba(251,175,69,.12);padding:clamp(10px,2vh,20px)}
-.sdkB-frame svg{display:block;width:100%;height:auto}
-.sdkB-frame svg text{font-family:Roboto,sans-serif}
-.sdkB [data-s]{opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
-.sdkB [data-s].on{opacity:1;transform:none}
-.sdkB-frame [data-s]{transform:none!important}
-@media (max-width:860px){.sdkB-wrap{grid-template-columns:1fr}}
-.sdkB-wrap{align-items:stretch!important}.sdkB-fig{display:flex;align-self:stretch}.sdkB-frame{flex:1;display:flex;align-items:center}.sdkB-frame svg{width:100%;height:auto;max-height:100%}
-</style>
-<div class="sdkB-wrap"><div><h2>My agents shall talk to your agents</h2><p class="sdkB-sub">With the AGNTCY app SDK. No shared framework, no shared vendor</p>
-<div class="sdkB-list"><div class="sdkB-i" data-s="1"><span class="sdkB-n">1</span><div><b>Install</b><span><code>pip install agntcy-app-sdk</code> or <code>uv add agntcy-app-sdk</code>. Requires Python 3.12+.</span></div></div><div class="sdkB-i" data-s="2"><span class="sdkB-n">2</span><div><b>Wrap each agent as an A2A server</b><span>Give it an agent card and an executor that calls your existing logic</br> (LangGraph, CrewAI, a vendor API).</span></div></div><div class="sdkB-i" data-s="3"><span class="sdkB-n">3</span><div><b>Choose a transport all agents can reach</b><span>This is the syntactic part. For agents in different places, run a shared SLIM node, for example.</span></div></div><div class="sdkB-i" data-s="4"><span class="sdkB-n">4</span><div><b>Call them from a client</b><span>An orchestrator, or any other agent, creates a client through the factory.</span></div></div></div></div>
-<figure class="sdkB-fig"><div class="sdkB-frame"><svg viewBox="0 0 420 340" role="img" aria-label="Install the SDK. Wrap your agent: the A2A server surrounds your agent logic, and its executor translates A2A messages into calls your agent understands. Connect through a shared SLIM node, and an orchestrator calls the agents through a client."><g data-s="1"><rect x="14" y="14" width="200" height="30" rx="8" fill="rgba(0,9,22,.8)" stroke="#fbaf45" stroke-width="1.5"/><text x="114" y="33" style="fill:#fbaf45;font-size:11px;font-weight:400;text-anchor:middle;font-family:ui-monospace,Menlo,Consolas,monospace">pip install agntcy-app-sdk</text><rect x="30" y="140" width="110" height="140" rx="14" fill="#021a38" stroke="#fff" stroke-width="2.4"/><text x="85" y="196" style="fill:#fff;font-size:12.5px;font-weight:500;text-anchor:middle;">Your agent</text><text x="85" y="218" style="fill:#b9c4d3;font-size:9.5px;font-weight:400;text-anchor:middle;">LangGraph</text><text x="85" y="232" style="fill:#b9c4d3;font-size:9.5px;font-weight:400;text-anchor:middle;">CrewAI</text><text x="85" y="246" style="fill:#b9c4d3;font-size:9.5px;font-weight:400;text-anchor:middle;">vendor API</text></g><g data-s="2"><rect x="14" y="64" width="262" height="244" rx="18" fill="rgba(251,175,69,.06)" stroke="#fbaf45" stroke-width="2" stroke-dasharray="6 5"/><text x="30" y="84" style="fill:#fbaf45;font-size:10px;letter-spacing:.14em">A2A SERVER</text><rect x="150" y="70" width="112" height="24" rx="12" fill="#04213f" stroke="#fbaf45" stroke-width="1.6"/><text x="206" y="86" style="fill:#fff;font-size:11px;font-weight:500;text-anchor:middle;">Agent card</text><rect x="168" y="140" width="92" height="140" rx="12" fill="#04213f" stroke="#fbaf45" stroke-width="2.2"/><text x="214" y="158" style="fill:#fbaf45;font-size:10px;letter-spacing:.12em;text-anchor:middle">EXECUTOR</text><rect x="180" y="170" width="68" height="22" rx="11" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.4"/><text x="214" y="185" style="fill:#fff;font-size:9.5px;font-weight:500;text-anchor:middle;">A2A message</text><path d="M214 196V224" stroke="#fbaf45" stroke-width="2"/><path d="M209 218l5 7 5-7" stroke="#fbaf45" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="180" y="230" width="68" height="22" rx="11" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.4"/><text x="214" y="245" style="fill:#fff;font-size:9.5px;font-weight:500;text-anchor:middle;">agent call</text><path d="M168 210H146" stroke="#fbaf45" stroke-width="2"/><path d="M152 205l-7 5 7 5" stroke="#fbaf45" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g data-s="3"><path d="M276 200H328" stroke="rgba(255,255,255,.35)" stroke-width="2"/><circle cx="360" cy="200" r="32" fill="#021a38" stroke="#fbaf45" stroke-width="2.5"/><text x="360" y="205" style="fill:#fbaf45;font-size:15px;font-weight:700;text-anchor:middle;">SLIM</text></g><g data-s="3" data-e="4"><text x="360" y="250" style="fill:#b9c4d3;font-size:10px;font-weight:400;text-anchor:middle;">shared node</text></g><g data-s="4"><rect x="296" y="14" width="112" height="48" rx="12" fill="#021a38" stroke="#fff" stroke-width="2.2"/><text x="352" y="34" style="fill:#fff;font-size:11.5px;font-weight:500;text-anchor:middle;">Orchestrator</text><text x="352" y="50" style="fill:#b9c4d3;font-size:8.5px;font-weight:400;text-anchor:middle;">client from the factory</text><path d="M352 62V168" stroke="rgba(255,255,255,.35)" stroke-width="2"/><path d="M345 230L314 262" stroke="rgba(255,255,255,.35)" stroke-width="2"/><path d="M375 230L378 262" stroke="rgba(255,255,255,.35)" stroke-width="2"/><rect x="282" y="262" width="60" height="36" rx="11" fill="#021a38" stroke="#22d3ee" stroke-width="2.2"/><text x="312" y="284" style="fill:#fff;font-size:10.5px;font-weight:500;text-anchor:middle;">Agent B</text><rect x="350" y="262" width="60" height="36" rx="11" fill="#021a38" stroke="#f472b6" stroke-width="2.2"/><text x="380" y="284" style="fill:#fff;font-size:10.5px;font-weight:500;text-anchor:middle;">Agent C</text><circle r="4" fill="#fbaf45" opacity="0"><animateMotion dur="1.6s" begin="0s" repeatCount="indefinite" calcMode="linear" path="M352 62V168"/><animate attributeName="opacity" dur="1.6s" begin="0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.85;1"/></circle><circle r="4" fill="#fbaf45" opacity="0"><animateMotion dur="2.2s" begin=".5s" repeatCount="indefinite" calcMode="linear" path="M328 200H142"/><animate attributeName="opacity" dur="2.2s" begin=".5s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.85;1"/></circle><circle r="4" fill="#fff" opacity="0"><animateMotion dur="2.2s" begin="1.4s" repeatCount="indefinite" calcMode="linear" path="M142 220H328"/><animate attributeName="opacity" dur="2.2s" begin="1.4s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.85;1"/></circle><circle r="4" fill="#fbaf45" opacity="0"><animateMotion dur="1.8s" begin=".9s" repeatCount="indefinite" calcMode="linear" path="M345 230L314 262"/><animate attributeName="opacity" dur="1.8s" begin=".9s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.85;1"/></circle><circle r="4" fill="#fbaf45" opacity="0"><animateMotion dur="1.8s" begin="1.1s" repeatCount="indefinite" calcMode="linear" path="M375 230L378 262"/><animate attributeName="opacity" dur="1.8s" begin="1.1s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.85;1"/></circle></g></svg></div></figure>
-</div>
-<script>
-(function(){
-  var sec=document.currentScript.closest('section'),
-      els=[].slice.call(sec.querySelectorAll('[data-s]')),
-      total=4,n=0,active=false,
-      still=matchMedia('(prefers-reduced-motion:reduce)').matches||/[?&]shot=\d+/.test(location.search);
-  function render(){els.forEach(function(e){
-    var s=+e.getAttribute('data-s'),en=e.getAttribute('data-e');
-    e.classList.toggle('on',n>=s&&(!en||n<+en));
-  })}
-  if(still){n=total;render();return}
-  render();
-  function next(){if(n<total){n++;render();return true}return false}
-  function prev(){if(n>0){n--;render();return true}return false}
-  new IntersectionObserver(function(es){es.forEach(function(e){active=e.isIntersecting;if(!active){n=0;render()}})},{threshold:.6}).observe(sec);
-  window.addEventListener('keydown',function(e){
-    if(!active)return;
-    var fwd=[' ','ArrowDown','ArrowRight','PageDown','Enter'].indexOf(e.key)>-1,
-        back=['ArrowUp','ArrowLeft','PageUp'].indexOf(e.key)>-1;
-    if((fwd&&next())||(back&&prev())){e.preventDefault();e.stopImmediatePropagation()}
-  },true);
-  sec.addEventListener('click',function(){next()});
-})();
-</script>
-</section>
-<section class="block lsl"  data-title="Demo: how SLIM works" data-mode="Talk">
-<style>
-.lsl-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center;width:100%}
-.lsl h2{margin:0 0 .12em}
-.lsl-sub{margin:0 0 .8em;font-size:1.35em;font-weight:300;color:#fff;line-height:1.2}
-.lsl-list{display:grid;gap:12px}
-.lsl-i{display:flex;align-items:center;gap:1em;padding:.8em 1.1em;border:1px solid rgba(251,175,69,.65);border-radius:16px;background:rgba(251,175,69,.08)}
-.lsl-n{flex:none;width:2em;height:2em;border-radius:50%;display:grid;place-items:center;background:#fbaf45;color:var(--on-accent);font-family:var(--font-head),sans-serif;font-weight:700;font-size:.85em}
-.lsl-i b{display:block;font-weight:500;font-size:1em;color:#fff;line-height:1.25}
-.lsl-i span:not(.lsl-n){display:block;font-size:.76em;color:var(--muted);line-height:1.3;margin-top:.15em}
-.lsl-fig{margin:0;justify-self:center;width:min(100%,calc(64vh*1.15))}
-.lsl-frame{border:1px solid var(--border);border-radius:18px;background:rgba(0,9,22,.55);padding:clamp(10px,2vh,20px)}
-.lsl-frame svg{display:block;width:100%;height:auto}
-.lsl-frame svg text{font-family:Roboto,sans-serif}
-.lsl [data-s]{opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
-.lsl [data-s].on{opacity:1;transform:none}
-.lsl-frame [data-s]{transform:none!important}
-@media (max-width:860px){.lsl-wrap{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){.lsl-frame svg *{animation:none}}
-
-.lsl h2{color:#fbaf45}
-.lsl-frame{border-color:rgba(251,175,69,.7)!important;background:linear-gradient(rgba(251,175,69,.08),rgba(251,175,69,.08)),rgba(0,9,22,.6)!important;box-shadow:0 0 0 1px rgba(251,175,69,.15),0 10px 40px rgba(251,175,69,.12)}
-.lsl-k{display:block;margin:0 0 .25em;font-family:var(--font-head),sans-serif;font-size:.6em;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:#fbaf45}
-</style>
-<div class="lsl-wrap">
-<div><span class="lsl-k">Lungo</span><h2>How SLIM works</h2><p class="lsl-sub">The meeting point for all agent traffic</p>
-<div class="lsl-list"><div class="lsl-i" data-s="1"><span class="lsl-n">1</span><div><b>How everyone joins</b><span>Each agent connects out and registers a name</span></div></div><div class="lsl-i" data-s="2"><span class="lsl-n">2</span><div><b>One to one</b><span>The server finds who owns the name and forwards</span></div></div><div class="lsl-i" data-s="3"><span class="lsl-n">3</span><div><b>One to many</b><span>A broadcast reaches all the farms at once</span></div></div><div class="lsl-i" data-s="4"><span class="lsl-n">4</span><div><b>Routing only</b><span>No storing, no changes. Agents share a secret</span></div></div></div></div>
-<figure class="lsl-fig"><div class="lsl-frame"><svg viewBox="0 0 420 340" role="img" aria-label="Every Lungo agent connects out to the SLIM server and registers a name. The server looks the name up and forwards messages to one connection or to all farms, and only routes the A2A and MCP payloads.">
-<g data-s="1"><path d="M46 166V232" stroke="rgba(255,255,255,.3)" stroke-width="2" fill="none"/><path d="M128 166V232" stroke="rgba(255,255,255,.3)" stroke-width="2" fill="none"/><path d="M210 166V232" stroke="rgba(255,255,255,.3)" stroke-width="2" fill="none"/><path d="M292 166V232" stroke="rgba(255,255,255,.3)" stroke-width="2" fill="none"/><path d="M374 166V232" stroke="rgba(255,255,255,.3)" stroke-width="2" fill="none"/><path d="M210 64V122" stroke="rgba(255,255,255,.3)" stroke-width="2" fill="none"/><rect x="24" y="122" width="372" height="44" rx="16" fill="#0a2a47" stroke="#fbaf45" stroke-width="1.5" stroke-dasharray="5 5"/><rect x="24" y="122" width="372" height="44" rx="16" fill="rgba(251,175,69,.10)"/><text x="24" y="113" style="fill:#fbaf45;font-size:11px;font-weight:700;letter-spacing:.06em;text-anchor:start">SLIM SERVER</text><rect x="140" y="20" width="140" height="44" rx="14" fill="#021a38" stroke="#fbaf45" stroke-width="2.5"><animate attributeName="stroke-opacity" dur="2.4s" repeatCount="indefinite" values="1;.55;1"/></rect><text x="210" y="40" style="fill:#fff;font-size:13.5px;font-weight:700;text-anchor:middle">Coffee Exchange</text><text x="210" y="55" style="fill:#b9c4d3;font-size:10.5px;text-anchor:middle">supervisor agent</text><rect x="9" y="232" width="74" height="40" rx="12" fill="#021a38" stroke="#2dd4bf" stroke-width="2.5"/><text x="46" y="256.5" style="fill:#fff;font-size:12.5px;font-weight:500;text-anchor:middle">Brazil</text><rect x="91" y="232" width="74" height="40" rx="12" fill="#021a38" stroke="#ffffff" stroke-width="2.5"/><text x="128" y="256.5" style="fill:#fff;font-size:12.5px;font-weight:500;text-anchor:middle">Colombia</text><rect x="173" y="232" width="74" height="40" rx="12" fill="#021a38" stroke="#38bdf8" stroke-width="2.5"/><text x="210" y="256.5" style="fill:#fff;font-size:12.5px;font-weight:500;text-anchor:middle">Vietnam</text><rect x="255" y="232" width="74" height="40" rx="12" fill="#021a38" stroke="rgba(255,255,255,.55)" stroke-width="2.5"/><text x="292" y="249" style="fill:#fff;font-size:11.5px;font-weight:500;text-anchor:middle">Weather</text><text x="292" y="263" style="fill:#b9c4d3;font-size:10px;text-anchor:middle">MCP server</text><rect x="337" y="232" width="74" height="40" rx="12" fill="#021a38" stroke="rgba(255,255,255,.55)" stroke-width="2.5"/><text x="374" y="249" style="fill:#fff;font-size:11.5px;font-weight:500;text-anchor:middle">Payments</text><text x="374" y="263" style="fill:#b9c4d3;font-size:10px;text-anchor:middle">MCP server</text></g>
-<g data-s="1" data-e="2"><text x="396" y="113" style="fill:#fbaf45;font-size:11px;font-weight:700;letter-spacing:.06em;text-anchor:end">outbound connections</text><circle r="4.5" fill="#fbaf45" opacity="0"><animateMotion dur="1.6s" begin="0s" repeatCount="indefinite" calcMode="linear" path="M210 64V122"/><animate attributeName="opacity" dur="1.6s" begin="0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.88;1"/></circle><circle r="4.5" fill="#fbaf45" opacity="0"><animateMotion dur="1.8s" begin="0.0s" repeatCount="indefinite" calcMode="linear" path="M46 232V166"/><animate attributeName="opacity" dur="1.8s" begin="0.0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.88;1"/></circle><circle r="4.5" fill="#fbaf45" opacity="0"><animateMotion dur="1.8s" begin="0.25s" repeatCount="indefinite" calcMode="linear" path="M128 232V166"/><animate attributeName="opacity" dur="1.8s" begin="0.25s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.88;1"/></circle><circle r="4.5" fill="#fbaf45" opacity="0"><animateMotion dur="1.8s" begin="0.5s" repeatCount="indefinite" calcMode="linear" path="M210 232V166"/><animate attributeName="opacity" dur="1.8s" begin="0.5s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.88;1"/></circle><circle r="4.5" fill="#fbaf45" opacity="0"><animateMotion dur="1.8s" begin="0.75s" repeatCount="indefinite" calcMode="linear" path="M292 232V166"/><animate attributeName="opacity" dur="1.8s" begin="0.75s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.88;1"/></circle><circle r="4.5" fill="#fbaf45" opacity="0"><animateMotion dur="1.8s" begin="1.0s" repeatCount="indefinite" calcMode="linear" path="M374 232V166"/><animate attributeName="opacity" dur="1.8s" begin="1.0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.88;1"/></circle></g>
-<g data-s="2" data-e="3"><text x="396" y="113" style="fill:#fbaf45;font-size:11px;font-weight:700;letter-spacing:.06em;text-anchor:end">looks up the name</text><path d="M210 64V122" stroke="#fbaf45" stroke-width="3" fill="none"/><path d="M210 144H128" stroke="#fbaf45" stroke-width="3" fill="none"/><path d="M128 166V232" stroke="#fbaf45" stroke-width="3" fill="none"/><rect x="91" y="232" width="74" height="40" rx="12" fill="none" stroke="#fbaf45" stroke-width="3.5"/><circle r="4.5" fill="#fbaf45" opacity="0"><animateMotion dur="2.6s" begin="0s" repeatCount="indefinite" calcMode="linear" path="M210 64V144H128V232"/><animate attributeName="opacity" dur="2.6s" begin="0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.88;1"/></circle></g>
-<g data-s="3" data-e="4"><text x="396" y="113" style="fill:#fbaf45;font-size:11px;font-weight:700;letter-spacing:.06em;text-anchor:end">one name, all farms</text><path d="M210 64V122" stroke="#fbaf45" stroke-width="3" fill="none"/><path d="M46 144H210" stroke="#fbaf45" stroke-width="3" fill="none"/><path d="M46 166V232" stroke="#fbaf45" stroke-width="3" fill="none"/><path d="M128 166V232" stroke="#fbaf45" stroke-width="3" fill="none"/><path d="M210 166V232" stroke="#fbaf45" stroke-width="3" fill="none"/><rect x="9" y="232" width="74" height="40" rx="12" fill="none" stroke="#fbaf45" stroke-width="3.5"/><rect x="91" y="232" width="74" height="40" rx="12" fill="none" stroke="#fbaf45" stroke-width="3.5"/><rect x="173" y="232" width="74" height="40" rx="12" fill="none" stroke="#fbaf45" stroke-width="3.5"/><circle r="4.5" fill="#fbaf45" opacity="0"><animateMotion dur="2.6s" begin="0s" repeatCount="indefinite" calcMode="linear" path="M210 64V144H46V232"/><animate attributeName="opacity" dur="2.6s" begin="0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.88;1"/></circle><circle r="4.5" fill="#fbaf45" opacity="0"><animateMotion dur="2.6s" begin="0s" repeatCount="indefinite" calcMode="linear" path="M210 64V144H128V232"/><animate attributeName="opacity" dur="2.6s" begin="0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.88;1"/></circle><circle r="4.5" fill="#fbaf45" opacity="0"><animateMotion dur="2.6s" begin="0s" repeatCount="indefinite" calcMode="linear" path="M210 64V144V232"/><animate attributeName="opacity" dur="2.6s" begin="0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.1;.88;1"/></circle></g>
-<g data-s="4"><text x="396" y="113" style="fill:#fbaf45;font-size:11px;font-weight:700;letter-spacing:.06em;text-anchor:end">pass-through only</text><g opacity="0"><rect x="-15" y="-9" width="30" height="18" rx="9" fill="#04213f" stroke="#fbaf45" stroke-width="1.5"/><text x="0" y="4" style="fill:#fbaf45;font-size:10.5px;font-weight:700;text-anchor:middle">A2A</text><animateMotion dur="3.2s" begin="0s" repeatCount="indefinite" calcMode="linear" path="M210 64V144H128V232"/><animate attributeName="opacity" dur="3.2s" begin="0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.08;.9;1"/></g><g opacity="0"><rect x="-15" y="-9" width="30" height="18" rx="9" fill="#04213f" stroke="#fbaf45" stroke-width="1.5"/><text x="0" y="4" style="fill:#fbaf45;font-size:10.5px;font-weight:700;text-anchor:middle">MCP</text><animateMotion dur="3.2s" begin="1.6s" repeatCount="indefinite" calcMode="linear" path="M128 232V144H292V232"/><animate attributeName="opacity" dur="3.2s" begin="1.6s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.08;.9;1"/></g><g transform="translate(278 22)"><circle r="8" fill="#fbaf45"/><circle cx="-2" cy="-1.5" r="2.6" fill="none" stroke="#021a38" stroke-width="1.6"/><path d="M-0.2 0.4L3.6 4.2M1.8 2.4L3.4 0.8" stroke="#021a38" stroke-width="1.6" fill="none" stroke-linecap="round"/></g><g transform="translate(83 232)"><circle r="8" fill="#fbaf45"/><circle cx="-2" cy="-1.5" r="2.6" fill="none" stroke="#021a38" stroke-width="1.6"/><path d="M-0.2 0.4L3.6 4.2M1.8 2.4L3.4 0.8" stroke="#021a38" stroke-width="1.6" fill="none" stroke-linecap="round"/></g><g transform="translate(165 232)"><circle r="8" fill="#fbaf45"/><circle cx="-2" cy="-1.5" r="2.6" fill="none" stroke="#021a38" stroke-width="1.6"/><path d="M-0.2 0.4L3.6 4.2M1.8 2.4L3.4 0.8" stroke="#021a38" stroke-width="1.6" fill="none" stroke-linecap="round"/></g><g transform="translate(247 232)"><circle r="8" fill="#fbaf45"/><circle cx="-2" cy="-1.5" r="2.6" fill="none" stroke="#021a38" stroke-width="1.6"/><path d="M-0.2 0.4L3.6 4.2M1.8 2.4L3.4 0.8" stroke="#021a38" stroke-width="1.6" fill="none" stroke-linecap="round"/></g><g transform="translate(329 232)"><circle r="8" fill="#fbaf45"/><circle cx="-2" cy="-1.5" r="2.6" fill="none" stroke="#021a38" stroke-width="1.6"/><path d="M-0.2 0.4L3.6 4.2M1.8 2.4L3.4 0.8" stroke="#021a38" stroke-width="1.6" fill="none" stroke-linecap="round"/></g><g transform="translate(411 232)"><circle r="8" fill="#fbaf45"/><circle cx="-2" cy="-1.5" r="2.6" fill="none" stroke="#021a38" stroke-width="1.6"/><path d="M-0.2 0.4L3.6 4.2M1.8 2.4L3.4 0.8" stroke="#021a38" stroke-width="1.6" fill="none" stroke-linecap="round"/></g></g>
-
-
-
-
-</svg></div></figure>
-</div>
-<script>
-(function(){
-  var sec=document.currentScript.closest('section'),
-      els=[].slice.call(sec.querySelectorAll('[data-s]')),
-      total=4,n=0,active=false,
-      still=matchMedia('(prefers-reduced-motion:reduce)').matches||/[?&]shot=\d+/.test(location.search);
-  function center(){[].forEach.call(sec.querySelectorAll('.capin'),function(g){g.removeAttribute('transform');var bb=g.getBBox();g.setAttribute('transform','translate('+(210-(bb.x+bb.width/2))+' 0)')})}
-  center();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(center);addEventListener('resize',center);
-  function render(){els.forEach(function(e){
-    var s=+e.getAttribute('data-s'),en=e.getAttribute('data-e');
-    e.classList.toggle('on',n>=s&&(!en||n<+en));
-  })}
-  if(still){n=total;render();return}
-  render();
-  function next(){if(n<total){n++;render();return true}return false}
-  function prev(){if(n>0){n--;render();return true}return false}
-  new IntersectionObserver(function(es){es.forEach(function(e){active=e.isIntersecting;if(!active){n=0;render()}})},{threshold:.6}).observe(sec);
-  window.addEventListener('keydown',function(e){
-    if(!active)return;
-    var fwd=[' ','ArrowDown','ArrowRight','PageDown','Enter'].indexOf(e.key)>-1,
-        back=['ArrowUp','ArrowLeft','PageUp'].indexOf(e.key)>-1;
-    if((fwd&&next())||(back&&prev())){e.preventDefault();e.stopImmediatePropagation()}
-  },true);
-  sec.addEventListener('click',function(){next()});
-})();
-</script>
-</section>
-
 <section class="block lob"  data-title="Demo: observability" data-mode="Talk">
 <style>
 .lob-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center;width:100%}
@@ -2016,7 +1949,22 @@ html.shot.motion section.block>*{opacity:1!important;transform:none!important}
 </script>
 </section>
 
-<section class="block qa"  data-title="Thank you" data-mode="Q&amp;A"><h2>Thank you</h2><div class="qrs"><div class="qr" data-step="1"><a class="glare" href="https://agntcy.org/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span class="tile"><img src="../../images/qr-agntcy.png" alt="QR code for AGNTCY"></span></a><a class="ttl" href="https://agntcy.org/" target="_blank" rel="noopener">🌐 AGNTCY</a><span class="u">agntcy.org</span></div></div></section>
+<section class="block qa qa2"  data-title="Thank you! Questions?" data-mode="Q&amp;A"><style>
+section.block.qa2{justify-content:flex-start;padding-top:clamp(24px,5vh,60px);padding-bottom:clamp(24px,6vh,70px)}
+.qa2 h2{margin:0 0 clamp(12px,3vh,40px);text-align:center;width:100%}
+.qa2-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,80px);align-items:center;width:100%;max-width:1500px;margin:0 auto;text-align:left;flex:1}
+.qa2 .takehome{justify-self:center;gap:clamp(14px,2.4vh,26px);font-weight:500;font-size:1em}
+.qa2 .takehome .glare{width:clamp(240px,min(60vh,32vw),560px)}
+.qa2 .takehome .glare .tile{padding:clamp(16px,1.8vw,28px);border-radius:28px}
+.qa2 .takehome .glare img{border-radius:0}
+.qa2 .takehome .cap{font-family:var(--font-head),sans-serif;font-size:1.05em;font-weight:600;color:var(--text)}
+.qa2-r h3{margin:0 0 .7em;font-family:var(--font-head),sans-serif;font-size:clamp(20px,3.9vh,38px);font-weight:500;color:var(--a1)}
+.qa2-ls{display:grid;gap:clamp(10px,2vh,22px)}
+.qa2-l{display:flex;align-items:center;justify-content:space-between;gap:1em;padding:clamp(10px,2.1vh,22px) 1.3em;border:1px solid var(--a1);border-radius:16px;background:rgba(255,255,255,.05);color:#fff;text-decoration:none;font-size:clamp(15px,2.7vh,27px);font-weight:500;line-height:1.25;transition:background .2s ease,transform .2s ease}
+.qa2-l::after{content:"\2197";flex:none;color:var(--a1);font-size:1.1em}
+.qa2-l:hover,.qa2-l:focus-visible{background:rgba(255,255,255,.12);transform:translateX(4px)}
+@media (max-width:900px){.qa2-g{grid-template-columns:1fr}}
+</style><h2>Thank you! Questions?</h2><div class="qa2-g"><aside class="takehome"><div class="glare"><span class="tile"><img src="../../images/qr-home.png" alt="QR code to take the presentation home"></span></div><span class="cap">Take this content home! Scan now</span></aside><div class="qa2-r"><h3>Check these associated projects</h3><div class="qa2-ls"><a class="qa2-l" href="https://agntcy.org" target="_blank" rel="noopener">The AGNTCY official website</a><a class="qa2-l" href="https://github.com/agntcy/shadi" target="_blank" rel="noopener">SHADI (Secure Host for Agentic AI Dynamic Instantiation)</a><a class="qa2-l" href="https://github.com/agntcy/csit/tree/main" target="_blank" rel="noopener">CSIT (Continuous System Integration Testing)</a><a class="qa2-l" href="https://github.com/agntcy/observe/" target="_blank" rel="noopener">Observe SDK</a><a class="qa2-l" href="https://github.com/agntcy/telemetry-hub/tree/main" target="_blank" rel="noopener">Telemetry Hub</a></div></div></div></section>
 
 </main>
 <div id="index" role="dialog" aria-modal="true" aria-label="Slide index"><h2>Slides</h2><ol id="index-list"></ol></div>
